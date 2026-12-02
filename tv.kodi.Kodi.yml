@@ -664,6 +664,8 @@ modules:
           # bound by _verified in xbmc/interfaces/swig/fix-swig-3535.cmake
           versions:
             <=: 4.5.1
+      - type: patch
+        path: patches/swig-4.5.1-release-type-reference.patch
   - name: tinyxml
     cleanup:
       - /bin
