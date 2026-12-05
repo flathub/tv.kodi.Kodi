@@ -26,8 +26,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/Silicondust/libhdhomerun/archive/20361107/libhdhomerun-20361107.tar.gz",
-                    "sha256": "8ca33d1459e1ce79f4c8eac21b0366133737025e0b88f31f5bdded17486d0ac3",
+                    "url": "https://github.com/Silicondust/libhdhomerun/archive/20261204/libhdhomerun-20261204.tar.gz",
+                    "sha256": "d0f6b4581da634b10577e01ad042b9918030ae21bcfada40ca3ea44933168b24",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/Silicondust/libhdhomerun/releases/latest",
