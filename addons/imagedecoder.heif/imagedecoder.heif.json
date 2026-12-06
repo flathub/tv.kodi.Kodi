@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/imagedecoder.heif",
-            "commit": "95cafabda94b5e5ee1e1d369a5d16252084ad5a9"
+            "commit": "2bc705b7b26dbbec546e33323a548f08d977481f"
         },
         {
             "type": "file",

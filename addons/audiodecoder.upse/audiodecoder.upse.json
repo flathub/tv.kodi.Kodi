@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.upse",
-            "commit": "221dc3985eb5721e324bd67b738debe6527ebcb3"
+            "commit": "99b3939d8542d84741a6003ae1322cd156622793"
         },
         {
             "type": "file",

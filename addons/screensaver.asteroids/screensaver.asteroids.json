@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/screensaver.asteroids",
-            "commit": "a120539675830a8c408d7e611918cb7e9d39e60c"
+            "commit": "33cae18f53aed02bac44ed09cb9c8c426466ac72"
         },
         {
             "type": "file",

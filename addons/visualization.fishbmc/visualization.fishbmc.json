@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/visualization.fishbmc",
-            "commit": "ad159c5ad481f1f55ad0851502f0883ca54596c9"
+            "commit": "b48a1740e7d638d6c4f4e3fc6e613ffea32689a4"
         },
         {
             "type": "file",

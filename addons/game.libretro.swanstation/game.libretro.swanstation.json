@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.swanstation",
-            "commit": "5237977de7a34324473816532a9ca9eda18490f2"
+            "commit": "a3f2d251a5c5814fedddf71fdd395b7023ef3779"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/swanstation/archive/cc94ebcd38a88a0e90788d7c8bcd764a009a5fa0.tar.gz",
-                    "sha256": "5d35a9ea47917b7ad00b4630f1d2e85764e285308820def93b4cce379aa7983f"
+                    "url": "https://github.com/libretro/swanstation/archive/631f0fb31b809e0f889d7c551fe695788e39c1d3.tar.gz",
+                    "sha256": "a7da357d6eea94b5b88c0cbb8d6d55980d027af34eac96fcd88496ec11202852"
                 }
             ]
         }

@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.dosbox-pure",
-            "commit": "5bb86ca06ff279283e2acc0358fab266c82b1572"
+            "commit": "9f87a0debe7328fe3c2229ec69f2199951bf338e"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/dosbox-pure/archive/cdaea10ce8cac231bc341ca05d4c5e4e5fe0fbd5.tar.gz",
-                    "sha256": "c1c30bedc7254459d446047541570aad907252fdeb151daed2190ba64703ab97"
+                    "url": "https://github.com/libretro/dosbox-pure/archive/e39497e7c2a32c67c26e6598dd14f6d58c384bfd.tar.gz",
+                    "sha256": "2ab3a532739450563a93e5cb833cfdff72c2aedb9aa8fe543694d1fd1dfc188c"
                 }
             ]
         }

@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/visualization.waveform",
-            "commit": "8e62fef394ef8ad0c511c2b74eac3d55447e1573"
+            "commit": "024541cfd3590ab8d56a71ca43ca479bc65b7757"
         },
         {
             "type": "file",

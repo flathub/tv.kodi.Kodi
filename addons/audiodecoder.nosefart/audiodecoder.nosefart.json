@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.nosefart",
-            "commit": "d2f716b3af931b74a2f40c896464e6e9d0f1dd1c"
+            "commit": "83b5651b865cd3b2e846acd1a82c2aeb85f3883f"
         },
         {
             "type": "file",

@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.qsf",
-            "commit": "ed24a15f9ed01cfdafe1f051895d11c5286a442f"
+            "commit": "d5184280620037e3ded3c9291f0661af16f523db"
         },
         {
             "type": "file",

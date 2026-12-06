@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.a5200",
-            "commit": "d2b880cfe1a0be927350075799b9da9e9bc1872c"
+            "commit": "244bd9061d1d96989fa773d61e4f64e609f54a49"
         },
         {
             "type": "file",
