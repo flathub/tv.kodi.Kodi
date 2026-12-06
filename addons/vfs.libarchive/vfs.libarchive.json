@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/vfs.libarchive",
-            "commit": "b9af3f062e06c301be4d588b7dd023b620e78fe4"
+            "commit": "13e956d734aa4d4c8b9c0f51f24bd9d335453458"
         },
         {
             "type": "file",

@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/screensaver.pyro",
-            "commit": "f66119d1ccb830ffcdcaa2e5ea5e768d8b57798a"
+            "commit": "8a5f78c0d2ded5437f3acc943bf4590db07207e7"
         },
         {
             "type": "file",

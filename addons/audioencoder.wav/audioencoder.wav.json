@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audioencoder.wav",
-            "commit": "648358bcba40ba6c53e97aabd56b9071484e089b"
+            "commit": "5369ee7a16ce07cc86febbb0be53460916a0e5bd"
         },
         {
             "type": "file",

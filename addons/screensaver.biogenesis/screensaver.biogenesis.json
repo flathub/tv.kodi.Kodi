@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/screensaver.biogenesis",
-            "commit": "e0598b4e59629e221a4852a59d9a047b1bf6e89a"
+            "commit": "3d54c90e3371d036601aa8489f79257199578e8a"
         },
         {
             "type": "file",

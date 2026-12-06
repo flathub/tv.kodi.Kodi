@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.usf",
-            "commit": "0df2a0a09fd8f68e3275c20e6fec3d5cab14f621"
+            "commit": "9c730bd750f7c8095018914e09564ce6f56d6c1f"
         },
         {
             "type": "file",

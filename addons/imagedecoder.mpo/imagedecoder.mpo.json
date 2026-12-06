@@ -6,7 +6,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/imagedecoder.mpo",
-            "commit": "1a81ea14061b1b5aeaeb8b145675f6125081a33c"
+            "commit": "af48052e52e041f600c5f3fa1558f4772ef9eb78"
         },
         {
             "type": "file",

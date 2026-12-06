@@ -13,7 +13,7 @@ desktop-file-name-suffix: ' (Beta)'
 x-kodi-source: &kodi-source
   type: git
   url: https://github.com/xbmc/xbmc.git
-  commit: d686683a55d50e576dd282f53fb2bf9914931b38
+  commit: 7897462f7ca46d893510ded3104aa73a95c07375
   x-checker-data:
     type: git
     tag-pattern: ^(\d+\.\d+(?:\w+)?(?:-\w+)?)$
@@ -161,11 +161,12 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n9.0.2.tar.gz
-        sha512: 21bf3fbcdfd2f41ea6edeab40433fecfe362b09ecaa177a652471b54f9357011b4f74dab18245ab1c26f1a473b94205490baecb42289afd2effd603cd0b22b59
+        url: https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n9.0.3.tar.gz
+        sha512: a7d1ec2467b9bea8a4a76448748be0fdc268fa2ee5423e9d491d9d07b7b6fb9ac8f984f4f24437593adcd053dea61a9fb3c86e508a62b76681006e197ca46398
         x-checker-data:
           type: anitya
           project-id: 5405
+          versions: {<: '9.1'}
           url-template: https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n$version.tar.gz
       - type: file
         url: https://raw.githubusercontent.com/xbmc/xbmc/bc56c2fcd679a9bbb8c9d13b505a6c7285f7206c/tools/depends/target/ffmpeg/001-ffmpeg-all-libpostproc-plugin.patch
@@ -347,12 +348,13 @@ modules:
       - --disable-example-progs
     sources:
       - type: archive
-        url: https://github.com/libcdio/libcdio/releases/download/2.4.0/libcdio-2.4.0.tar.bz2
+        url: https://github.com/libcdio/libcdio-C/releases/download/2.4.0/libcdio-2.4.0.tar.bz2
         sha256: 8e6a305f81e45a78b41ce696d34497cc208d97075469d7304c11a6d44bf006ac
         x-checker-data:
-          type: anitya
-          project-id: 1573
-          url-template: https://github.com/libcdio/libcdio/releases/download/$version/libcdio-$version.tar.bz2
+          type: github
+          repo: libcdio/libcdio-C
+          tag-pattern: ^([\d.]+)$
+          asset-name: libcdio-${version}.tar.bz2
   - name: libcec
     buildsystem: cmake-ninja
     cleanup:
@@ -439,8 +441,8 @@ modules:
       - --disable-static
     sources:
       - type: archive
-        url: https://ftp.gnu.org/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz
-        sha256: 04bfe8ef75db7d629a33de767599765cecadc56274a39822d5d081030d577685
+        url: https://ftp.gnu.org/gnu/libmicrohttpd/libmicrohttpd-1.0.11.tar.gz
+        sha256: f227a044b75688e449b58ddedf0582255cc562899ff69f173a8ef76439744b4e
         x-checker-data:
           type: anitya
           project-id: 1658
@@ -454,8 +456,8 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://github.com/sahlberg/libnfs/archive/libnfs-8.0.0.tar.gz
-        sha512: d36127b8c2683b2a80b7e7f27b7c02f58951ca27da0a5e8984c979def9ad3a5947dedb7a0f890e7013d68bf58b79b29298526013f62b430a8edbcf4c77f557e4
+        url: https://github.com/sahlberg/libnfs/archive/libnfs-8.1.0.tar.gz
+        sha512: 29a07c5fbba638738eb9b5443f4d1be0c424b8a5bf6982c40fb791123cbefdd930fff0b04d5debb21151991168f3ebaebab6e7f03bc1c64013e62040bb6a55f4
         x-checker-data:
           type: anitya
           project-id: 7325
@@ -469,12 +471,13 @@ modules:
       - --disable-static
     sources:
       - type: archive
-        url: https://github.com/libimobiledevice/libplist/releases/download/2.8.0/libplist-2.8.0.tar.bz2
-        sha512: 8adeb6357c3f4059f94002308d7f23b04d43156c5c7bcd62ea2a6bf077990957b8b53026d3ab31b9bfa892fe9d3b88b20219b1b0be208cb1c179ba88926eaa83
+        url: https://github.com/libimobiledevice/libplist/releases/download/2.8.1/libplist-2.8.1.tar.bz2
+        sha512: 5fac7f1a947b73053f41c6765e3225e822cf64a1defe73ffcadeec21c3af2b048de5a3981ccae44ef617932fe56778a470159d09b85ef0d196da160c70b2470f
         x-checker-data:
-          type: anitya
-          project-id: 11675
-          url-template: https://github.com/libimobiledevice/libplist/releases/download/$version/libplist-$version.tar.bz2
+          type: github
+          repo: libimobiledevice/libplist
+          tag-pattern: ^([\d.]+)$
+          asset-name: libplist-${version}.tar.bz2
   - name: libudfread
     buildsystem: meson
     config-opts:
@@ -511,7 +514,7 @@ modules:
     sources:
       - type: archive
         url: https://files.pythonhosted.org/packages/a9/75/b8a9ba9a15b1b190d1fb21e75e921934c9bcd7e63e137f96b56ed274328c/pycryptodome-3.24.1.tar.gz
-        sha512: 19421bd637d484b475037c47236c9cc140da0428601b7abad81e00b79ca2c4c52674638ecda64be4d4f024d835935150e28623131083c603363bf0cdcdc642cb
+        sha256: 3f9e74444c0ecbec7af232a95d282c74b114d53212ce075ed17b7fd7dca32bb3
         x-checker-data:
           type: pypi
           name: pycryptodome
@@ -603,8 +606,8 @@ modules:
         PERL5LIB: /app/lib/perl5
     sources:
       - type: archive
-        url: https://download.samba.org/pub/samba/stable/samba-4.25.1.tar.gz
-        sha256: 7f367545bca69aa96897628f82f0f04d4b66b3bcb36cb978b9bb952c4b4c428d
+        url: https://download.samba.org/pub/samba/stable/samba-4.25.2.tar.gz
+        sha256: d9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26
         x-checker-data:
           type: anitya
           project-id: 4758
@@ -794,7 +797,7 @@ modules:
           - find /app -type f | LC_ALL=C sort > .app-files
           - test -s .app-files
 
-  # pvr.argustv, pvr.filmon, pvr.pctv, pvr.stalker, visualization.shadertoy
+  # pvr.argustv, pvr.filmon, pvr.kofin, pvr.pctv, pvr.stalker, visualization.shadertoy
   - name: jsoncpp
     buildsystem: cmake-ninja
     builddir: true
@@ -898,7 +901,6 @@ modules:
   - addons/game.libretro.yabasanshiro/game.libretro.yabasanshiro.json
   - addons/game.libretro.yabause/game.libretro.yabause.json
   - addons/game.shader.presets/game.shader.presets.json
-  - addons/imagedecoder.heif/imagedecoder.heif.json
   - addons/imagedecoder.mpo/imagedecoder.mpo.json
   - addons/imagedecoder.raw/imagedecoder.raw.json
   - addons/imagedecoder.svg/imagedecoder.svg.json
@@ -917,6 +919,7 @@ modules:
   - addons/pvr.hdhomerun/pvr.hdhomerun.json
   - addons/pvr.hts/pvr.hts.json
   - addons/pvr.iptvsimple/pvr.iptvsimple.json
+  - addons/pvr.kofin/pvr.kofin.json
   - addons/pvr.mediaportal.tvserver/pvr.mediaportal.tvserver.json
   - addons/pvr.mythtv/pvr.mythtv.json
   - addons/pvr.nextpvr/pvr.nextpvr.json
@@ -977,20 +980,6 @@ modules:
       - *kodi-source
       - type: patch
         path: patches/kodi.sh.in.patch
-      - type: patch
-        path: patches/kodi-videoplayer-revert-empty-packet-sleep.patch
-      - type: patch
-        path: patches/kodi-videoplayer-mark-dropped-input.patch
-      - type: patch
-        path: patches/kodi-videoplayer-empty-packet-backoff.patch
-      - type: patch
-        path: patches/kodi-videoplayer-retry-addon-empty-packet.patch
-      - type: patch
-        path: patches/kodi-python-set-async-exc.patch
-      - type: patch
-        path: patches/kodi-script-stop-timeout.patch
-      - type: patch
-        path: patches/kodi-script-abort-notify.patch
       - type: file
         path: addon-list.txt
         dest: build/download/
@@ -1508,11 +1497,6 @@ add-extensions:
     bundle: true
     autodelete: true
     no-autodownload: false
-  tv.kodi.Kodi.Addon.imagedecoder.heif:
-    directory: lib/kodi/addons/imagedecoder.heif
-    bundle: true
-    autodelete: true
-    no-autodownload: false
   tv.kodi.Kodi.Addon.imagedecoder.mpo:
     directory: lib/kodi/addons/imagedecoder.mpo
     bundle: true
@@ -1600,6 +1584,11 @@ add-extensions:
     no-autodownload: false
   tv.kodi.Kodi.Addon.pvr.iptvsimple:
     directory: lib/kodi/addons/pvr.iptvsimple
+    bundle: true
+    autodelete: true
+    no-autodownload: false
+  tv.kodi.Kodi.Addon.pvr.kofin:
+    directory: lib/kodi/addons/pvr.kofin
     bundle: true
     autodelete: true
     no-autodownload: false

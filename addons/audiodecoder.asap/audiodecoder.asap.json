@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.asap",
-            "commit": "d4705fab65d516e81dcfe8987f1197bfa882a5e0"
+            "commit": "9c5e86761f1b30b80c7398a844eb01415664df93"
         },
         {
             "type": "file",

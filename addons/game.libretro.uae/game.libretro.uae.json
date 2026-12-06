@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.uae",
-            "commit": "ae8779484f98b78112cadeb81fb1807687c3668e"
+            "commit": "a04cd2b86fb7a7dc1915ef8130bec2977688db07"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/libretro-uae/archive/7387937066b1b693816c3b4e2b7a0c601d41363d.tar.gz",
-                    "sha256": "662b59b88083477c41dfb79ef27762fc69b938dbc509f7da8104919b5efd95e3"
+                    "url": "https://github.com/libretro/libretro-uae/archive/d366f77c60e5a5f059f129cc3773d3048306083b.tar.gz",
+                    "sha256": "65fc607cce8e0e9614b089674e63c90651f62e91dfdb88c2df1e9bd09d511e60"
                 }
             ]
         }

@@ -1,11 +1,11 @@
 {
-    "name": "imagedecoder.heif",
+    "name": "pvr.kofin",
     "buildsystem": "cmake-ninja",
     "sources": [
         {
             "type": "git",
-            "url": "https://github.com/xbmc/imagedecoder.heif",
-            "commit": "95cafabda94b5e5ee1e1d369a5d16252084ad5a9"
+            "url": "https://github.com/kodi-pvr/pvr.kofin",
+            "commit": "0d2b1f42c2b2dd5e2e3cd98a2d96bce333cf2894"
         },
         {
             "type": "file",
@@ -24,6 +24,6 @@
         "-DCMAKE_PREFIX_PATH=/app"
     ],
     "post-install": [
-        "bash $FLATPAK_BUILDER_BUILDDIR/gen-addon-metainfo.sh imagedecoder.heif"
+        "bash $FLATPAK_BUILDER_BUILDDIR/gen-addon-metainfo.sh pvr.kofin"
     ]
 }

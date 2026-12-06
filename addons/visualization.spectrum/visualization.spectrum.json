@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/visualization.spectrum",
-            "commit": "512fd83ae1b59b0a7ba929657160dcde930a3976"
+            "commit": "9943990952bba16ca1ca1ef71301aac4e63da147"
         },
         {
             "type": "file",
