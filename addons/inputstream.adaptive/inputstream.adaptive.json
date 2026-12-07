@@ -14,11 +14,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/inputstream.adaptive",
-            "commit": "4bbfbc67f97b5c06760c7b40bfc51b787e4bd542"
-        },
-        {
-            "type": "patch",
-            "path": "inputstream.adaptive-002-wait-briefly-for-a-sample-being-read.patch"
+            "commit": "ba7c48115cbb913e10681a4a0eafe653b7f15319"
         },
         {
             "type": "file",

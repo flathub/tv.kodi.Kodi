@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/visualization.pictureit",
-            "commit": "407b20c1ea2ed73599473efed5eab98bfcb2e245"
+            "commit": "a97f32e2f96a558012d9f5a0a689d1220a9abe4d"
         },
         {
             "type": "file",

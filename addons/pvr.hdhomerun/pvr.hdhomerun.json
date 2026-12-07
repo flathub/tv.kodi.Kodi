@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-pvr/pvr.hdhomerun",
-            "commit": "7ea7f16bbfa7c88ad1cbc2694afa601936efa0d1"
+            "commit": "ef4153955540a6fea9bc8b6e94e04bdbf1f82652"
         },
         {
             "type": "file",
@@ -30,8 +30,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/Silicondust/libhdhomerun/archive/20260313/libhdhomerun-20260313.tar.gz",
-                    "sha256": "92a1df224a7c3636b596fc0ca44c9debe0b92440f5287686af79a756b8f5200a",
+                    "url": "https://github.com/Silicondust/libhdhomerun/archive/20261204/libhdhomerun-20261204.tar.gz",
+                    "sha256": "d0f6b4581da634b10577e01ad042b9918030ae21bcfada40ca3ea44933168b24",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/Silicondust/libhdhomerun/releases/latest",

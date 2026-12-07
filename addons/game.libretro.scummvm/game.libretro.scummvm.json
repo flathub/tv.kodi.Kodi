@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.scummvm",
-            "commit": "7a49a9c84cdb2ddfe057ef483a6038680deece44"
+            "commit": "41b34cc3464827f6e68503e4569827c64b35dc7b"
         },
         {
             "type": "file",
@@ -152,13 +152,13 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://raw.githubusercontent.com/kodi-game/game.libretro.scummvm/7a49a9c84cdb2ddfe057ef483a6038680deece44/depends/common/scummvm/0001-LIBRETRO-Fix-missing-library-version.patch",
+                    "url": "https://raw.githubusercontent.com/kodi-game/game.libretro.scummvm/41b34cc3464827f6e68503e4569827c64b35dc7b/depends/common/scummvm/0001-LIBRETRO-Fix-missing-library-version.patch",
                     "sha256": "7c5d6f71083c8c3f0ae54804dc628313206bfcc7ed952af7a6068702bbb7f7e4",
                     "dest-filename": "0001-LIBRETRO-Fix-missing-library-version.patch"
                 },
                 {
                     "type": "file",
-                    "url": "https://raw.githubusercontent.com/kodi-game/game.libretro.scummvm/7a49a9c84cdb2ddfe057ef483a6038680deece44/depends/common/scummvm/0002-LIBRETRO-Patch-libmad-libretro-dependency.patch",
+                    "url": "https://raw.githubusercontent.com/kodi-game/game.libretro.scummvm/41b34cc3464827f6e68503e4569827c64b35dc7b/depends/common/scummvm/0002-LIBRETRO-Patch-libmad-libretro-dependency.patch",
                     "sha256": "94b4b41fefa91dea8fb8802601b6b677c670473ecb2d2ab23b285cfb5fa8203a",
                     "dest-filename": "0002-LIBRETRO-Patch-libmad-libretro-dependency.patch"
                 },

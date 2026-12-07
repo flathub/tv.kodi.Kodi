@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.lrps2",
-            "commit": "80ef7dc143ddd39428e0bcbd050771e3948ed66e"
+            "commit": "72d79336faa99c145ac612b3a97726a5c78cbf15"
         },
         {
             "type": "patch",
@@ -52,8 +52,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/ps2/archive/38d3a83f4ecdec977d609ece8afcc527f5f68702.tar.gz",
-                    "sha256": "63cc6b89345422d2aefb4085e3e10d461b61c86865f5cff3bd4c56a8dadc0bce"
+                    "url": "https://github.com/libretro/ps2/archive/03f12e66b58fba32d40f8bb8d3069b603e0551b5.tar.gz",
+                    "sha256": "6508651712501e70b4b932ce0acdbf753c8bce8cc0bd496a9b0e735bb0ce226d"
                 }
             ]
         }

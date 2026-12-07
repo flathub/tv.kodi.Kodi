@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/visualization.starburst",
-            "commit": "f0f9400ac3ee9e7aa42f7308829482200bcb81e2"
+            "commit": "901b1f0c8ab8ae99869112bfccaa556725f3970c"
         },
         {
             "type": "file",
