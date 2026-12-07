@@ -357,6 +357,8 @@ modules:
           asset-name: libcdio-${version}.tar.bz2
   - name: libcec
     buildsystem: cmake-ninja
+    config-opts:
+      - -DHAVE_LINUX_API=ON
     cleanup:
       - /bin
     sources:
