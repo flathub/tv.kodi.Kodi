@@ -428,8 +428,8 @@ modules:
       - '*.a'
     sources:
       - type: archive
-        url: https://github.com/mariadb-corporation/mariadb-connector-c/archive/refs/tags/v3.4.11.tar.gz
-        sha512: 47d6fa55a9d562c11fdf9783972d0f745236e8d671db90cf132fa6d9cf9c4761f6ac03b14cd7eefb97d339603b903e19409b5bce56a1b5463e4c2479fb3b096f
+        url: https://github.com/mariadb-corporation/mariadb-connector-c/archive/refs/tags/v3.4.12.tar.gz
+        sha512: 439666e668d92149ec9a2d885304dc6c388798ce7180ffbf5b735a431837b12b9e139c8966a2f5df3b9d64bfe1173e58c25b030dd49ad410ea7ad961e00acc07
         x-checker-data:
           type: anitya
           project-id: 16939
