@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.vgmstream",
-            "commit": "3fe3f1be64aefc4f502808cc27ce2c0db88576d4"
+            "commit": "a6e0ebb5492ac1ae7663371432b9259c7b631f01"
         },
         {
             "type": "file",

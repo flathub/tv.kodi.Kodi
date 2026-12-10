@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.shader.presets",
-            "commit": "275965eb43e36d5eb679d7baf30b1ea8320fab50"
+            "commit": "be562548c4b27656c04928e210b9a08cfb452a12"
         },
         {
             "type": "file",

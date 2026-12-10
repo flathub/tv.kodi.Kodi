@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/visualization.projectm",
-            "commit": "8788200c697dc005e768ef9646691f478b5906c3"
+            "commit": "cf353090cedc7f2584042bf05601ee144bbd7c80"
         },
         {
             "type": "file",

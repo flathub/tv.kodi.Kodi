@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.virtualjaguar",
-            "commit": "70f3434f2ed26675d74fd022603c5ecaf39ef233"
+            "commit": "d73a6e8cf5bc5c0f81e5acb25ec9176bc764489c"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/virtualjaguar-libretro/archive/e7db53678b86e2fceb459e26cf09d2fdaaa4d395.tar.gz",
-                    "sha256": "51224cd09877a7eb77ce83caecaffd441a10b9aa70ce514cf02106c60b3a1173"
+                    "url": "https://github.com/libretro/virtualjaguar-libretro/archive/767e1d347ef8b476a9be38497180736c7997d044.tar.gz",
+                    "sha256": "53a8e5bfe64834df4037e27c52cc0f187496bb64d8625d1fbfe73d9c1e1b079d"
                 }
             ]
         }

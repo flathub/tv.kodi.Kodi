@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.atari800",
-            "commit": "2c58aca54b206f3de23fc163901ace0395125e3c"
+            "commit": "5c5b85bb7ad909cb2480493b38d43598b1ba947d"
         },
         {
             "type": "file",
