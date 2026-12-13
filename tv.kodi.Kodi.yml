@@ -101,8 +101,8 @@ modules:
       - /lib/*.so
     sources:
       - type: archive
-        url: https://github.com/google/flatbuffers/archive/refs/tags/v25.12.19-2026-02-06-03fffb2.tar.gz
-        sha512: 61d71f830a249d16e5d9e3d7ffde40b123bddc3824c3431aeedc3c19eb9913ca5c6ae4d509a65824242b50b363037cd9d5b084170e4719d8b24762c13be054c4
+        url: https://github.com/google/flatbuffers/archive/refs/tags/v26.12.11.tar.gz
+        sha512: 41d267e41cf1db644ff1de13b370a57cc2241198ecd2044146d5e431f1fa9036d6c2b158c19526c8510c3aa9752e62b627d1499c12cf9b5af01ddd36bfc419d9
         x-checker-data:
           type: anitya
           project-id: 16642
