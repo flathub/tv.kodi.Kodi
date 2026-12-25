@@ -19,7 +19,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.blastem",
-            "commit": "e990f4d6ad1b3d7fe2745357fc2bfa5477b24b18"
+            "commit": "eefdf1506550a28780bd0a7177075dd8663f1655"
         }
     ],
     "modules": [
@@ -41,8 +41,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/blastem/archive/ec73825ece2a134beb7825a5fd6fd21a398ff12e.tar.gz",
-                    "sha256": "7b8cdc6d1d9a6e0b3c459ad8d93c1fae79449e06d22c46ea020ad5cedba307c1"
+                    "url": "https://github.com/libretro/blastem/archive/b910633a2564a167939891c1c66b8b8de0c6f22f.tar.gz",
+                    "sha256": "45f2fe152733ed4f17eaa3aa7e7cd2f2f7419f96ffb63b7150a3b049b109dd98"
                 }
             ]
         }

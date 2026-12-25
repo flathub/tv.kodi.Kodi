@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.bluemsx",
-            "commit": "628abfec300e626dfd639986dfbdfbaa9ab556cb"
+            "commit": "076373e1c337d025f35f42bf2893f24584956fc8"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/blueMSX-libretro/archive/e3086eb5d36d77fa11704cf53dc176686e70127d.tar.gz",
-                    "sha256": "55d7f4feed17592d2c726469b00ec239cb4b8f2093a29b912931f25035838b9b"
+                    "url": "https://github.com/libretro/blueMSX-libretro/archive/75de53a3c851e1e951f09add6b59314cdf06b46b.tar.gz",
+                    "sha256": "23ce53f09acdda4d0bdccb244ee098d1ba42ad0c021e67cce47d0968c8a4f9c5"
                 }
             ]
         }

@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.dumb",
-            "commit": "a03e6ba7300d0956a121f69e5fe9e2b426a60672"
+            "commit": "9c29c2f79e5091708664f0e4c73ffc54156bf718"
         },
         {
             "type": "file",

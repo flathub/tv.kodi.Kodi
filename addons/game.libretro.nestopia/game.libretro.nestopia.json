@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.nestopia",
-            "commit": "5c0ed65ff8e0c280d83a2e4f3760d9c4e3bbf004"
+            "commit": "b32df1d16b2338dc76c0e785412f600e73390eeb"
         },
         {
             "type": "file",
@@ -42,12 +42,12 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/nestopia/archive/f1e02d12664834536edbf7352995a3d0cd1caef4.tar.gz",
-                    "sha256": "39c1567bf60b3c374d40e4b39ba72b1bd453a5bc3db32e8d079976c2b9ef502c"
+                    "url": "https://github.com/libretro/nestopia/archive/42058b8d0dd3f1cad84dce3ada9cc42724b57e69.tar.gz",
+                    "sha256": "7e7e61e247466b10c5579b06a900528ee7983b58e56533c45ba7d356c51de767"
                 },
                 {
                     "type": "file",
-                    "url": "https://raw.githubusercontent.com/kodi-game/game.libretro.nestopia/5c0ed65ff8e0c280d83a2e4f3760d9c4e3bbf004/depends/common/nestopia/0001-Disable-video-filter-by-default.patch",
+                    "url": "https://raw.githubusercontent.com/kodi-game/game.libretro.nestopia/b32df1d16b2338dc76c0e785412f600e73390eeb/depends/common/nestopia/0001-Disable-video-filter-by-default.patch",
                     "sha256": "d49a2a8bce6181f44383e5e0ed11b9abb8f9393ce1ddadc3752492818a7a47d0",
                     "dest-filename": "0001-Disable-video-filter-by-default.patch"
                 },

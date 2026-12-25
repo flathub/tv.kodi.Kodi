@@ -14,7 +14,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/inputstream.adaptive",
-            "commit": "ba7c48115cbb913e10681a4a0eafe653b7f15319"
+            "commit": "7efc0f91b4492cb347028c05d8f29181bb5cb31b"
         },
         {
             "type": "file",

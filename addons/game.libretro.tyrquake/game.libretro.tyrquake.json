@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.tyrquake",
-            "commit": "4a6792f1f8eecdbb8a6c5b965e93bb4e04f4d44a"
+            "commit": "d9bcdc19f121fcb16a21f2be51262eaf66289bec"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/tyrquake/archive/67db338ff4d27fdbcead61d4e54938d758ae62cb.tar.gz",
-                    "sha256": "57d42b71613c092303cf8be817ef3d84c867e3c7ec9d61f06bd890c26d4c15c2"
+                    "url": "https://github.com/libretro/tyrquake/archive/956701d7ddddeb57f3ace660482c053c78c07418.tar.gz",
+                    "sha256": "606537cb9ded4b38da95062cd5ed0c6fb228c34c170346b958733f5ec0da01d2"
                 }
             ]
         }

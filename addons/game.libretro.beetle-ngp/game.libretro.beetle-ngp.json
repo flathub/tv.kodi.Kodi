@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.beetle-ngp",
-            "commit": "eac2378630322ba009c2de3b7620ae0538a2ecd7"
+            "commit": "4ab06a827070c4ff79aeed41a44247dd7f31aad3"
         },
         {
             "type": "file",

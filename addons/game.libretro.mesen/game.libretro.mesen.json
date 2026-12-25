@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.mesen",
-            "commit": "2c75b88e7447000262faa028016c7e217008d0a3"
+            "commit": "93baf215352d20f87c8d3b54045a5c6d49492364"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/Mesen/archive/0102910c39ad1a62bc3f784466f3f67ca9eae335.tar.gz",
-                    "sha256": "360f97e907ada9b8e28a95652aa1d07656340e1d84ff868312745a566b250e01"
+                    "url": "https://github.com/libretro/Mesen/archive/db07fcfce64cb09e95b4c61bff39d94c457eeddb.tar.gz",
+                    "sha256": "3060a8dc05e27291a3c997a6f823c1969540e54eb7523489f5392a1b9f47a527"
                 }
             ]
         }

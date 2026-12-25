@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.dolphin",
-            "commit": "85a1ff277b5b64b3d5b2d8d1ef32da3346ed8612"
+            "commit": "3c61384a8b1d6f2462cfe1ae837c0338302d72ca"
         },
         {
             "type": "file",
@@ -223,8 +223,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/dolphin/archive/0863ee3700978e826b0d95b72d4742e537a7325b.tar.gz",
-                    "sha256": "136e04093a0d9e2ba9edb5d7ccc10aedddd5744dc1a2d1c224a92b5f1769b4e5"
+                    "url": "https://github.com/libretro/dolphin/archive/66244e60306b33616efd2026ed7f4a8ca9704d46.tar.gz",
+                    "sha256": "f22b167654a58b0e0f1f49296277a425cc0ac98c7e22b54ebdcef6453e08f2c9"
                 },
                 {
                     "type": "archive",

@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.gearsystem",
-            "commit": "dfa3a885b052eda11ee0979b8791295a5597efce"
+            "commit": "94276a0cf1093aee2ed7a4ee9685dd3ea0c2d4be"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/drhelius/Gearsystem/archive/4b3b1b266e536848ab23b8733f783ae17f0126a6.tar.gz",
-                    "sha256": "e810cc8b314d749f41329a2fa83242c6c3011dfc8a987b32f9f4d9b076720f21"
+                    "url": "https://github.com/drhelius/Gearsystem/archive/21141fc4090efe932a2dcd51c53f473c0bcb6e64.tar.gz",
+                    "sha256": "e2a460a28e8134ed35ee40931f48df19769077118a940a5c8a41b9b49a87bb20"
                 }
             ]
         }

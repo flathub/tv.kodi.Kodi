@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.vecx",
-            "commit": "65742b9a40e64838ca3242971df781c83aabfbc6"
+            "commit": "5ad7247c86c864a728a62d1e694a71986ce73134"
         },
         {
             "type": "file",

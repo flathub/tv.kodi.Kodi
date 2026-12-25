@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audiodecoder.openmpt",
-            "commit": "cc2b99cf9a61717ecde5a60af99abfebbf91a1fe"
+            "commit": "0ecd16671ec8919babb7e40a251e8a92f4cb1ccb"
         },
         {
             "type": "file",

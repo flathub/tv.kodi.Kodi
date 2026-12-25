@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.atari800",
-            "commit": "5c5b85bb7ad909cb2480493b38d43598b1ba947d"
+            "commit": "b936117b75d687bfeec9a9e149fd535a1cf493bc"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/libretro-atari800/archive/4e7fbc73765c1a9670c7506616046ad1d4ccda51.tar.gz",
-                    "sha256": "475f072f17059a23f402ee2744c00476aba5b7c819b1af3b38c933e45bdf2947"
+                    "url": "https://github.com/libretro/libretro-atari800/archive/87ed799f7c7f4366f4253169a1cddc7efb9ab80d.tar.gz",
+                    "sha256": "9a26c60cd47f24584240194f1b528417c91ffa4adb7e747cc9e03742d9e02c51"
                 }
             ]
         }

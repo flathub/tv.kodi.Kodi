@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.fceumm",
-            "commit": "dcb750818f9b380096c5f19c110bb87ae44c6c10"
+            "commit": "d029ef77792b29c1d4cfe8ab771daba61e69fbc1"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/libretro-fceumm/archive/77468e568d9fe9c48d684ca911f1a3fe7259fdf7.tar.gz",
-                    "sha256": "1e4f9855ff9fac48ead5177e559a9714aad25fa84b45dfa68b518224760abcab"
+                    "url": "https://github.com/libretro/libretro-fceumm/archive/fb919fb6fa881aaa6279b765d480220579e5c606.tar.gz",
+                    "sha256": "2e4c1dd61f20d5686d1dc6f7484ff7bad1e8140c5b17254b59c846e908f689a2"
                 }
             ]
         }

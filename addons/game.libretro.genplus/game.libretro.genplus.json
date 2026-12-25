@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.genplus",
-            "commit": "2a44e9225d09d7669f2daaf2a783b670c7f6e459"
+            "commit": "ef4dc4c748cf097ee282a2cfa88093605fd39ef3"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/Genesis-Plus-GX/archive/b9c2316441978d4015ba30e9a95d9b0e6f8ee981.tar.gz",
-                    "sha256": "3b0bc557a33239fd8c1fad9faf4a509858e3ea6afe7711a35c3c3f4b24425d8e"
+                    "url": "https://github.com/libretro/Genesis-Plus-GX/archive/51348f65738b0c75f4b8b4488fbc67645e3769af.tar.gz",
+                    "sha256": "b7714f7956e36403f4c064af7c78b903c975e6fb5f2e373c14389b92c2f49848"
                 }
             ]
         }

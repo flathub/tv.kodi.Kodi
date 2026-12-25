@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/audioencoder.lame",
-            "commit": "43649f8f150fce6f9aed1524d64aff2f24e7e6ab"
+            "commit": "ba5de748333dd25343616687b61fbec76329f5c8"
         },
         {
             "type": "file",

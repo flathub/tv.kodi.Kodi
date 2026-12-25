@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/vfs.rar",
-            "commit": "76c0bc985b58d72dc541428a8b2918efc8b26d0a"
+            "commit": "9b2ef225cd87dac04c82b4fb31864e66175a1b68"
         },
         {
             "type": "file",

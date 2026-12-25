@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.vbam",
-            "commit": "d386cf6e0a852a9427af73ca429ae0500f824716"
+            "commit": "eeb3edd10cb780f18edf636dc7f30a3fe9e3e8b9"
         },
         {
             "type": "file",
@@ -43,8 +43,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/visualboyadvance-m/visualboyadvance-m/archive/d410c458867037fec92ba47f7ca0f3151471f5e1.tar.gz",
-                    "sha256": "4d80c2a0f4e2ac17981c99e5dfa4545560f481053e2948d592a971a2de229ca5"
+                    "url": "https://github.com/visualboyadvance-m/visualboyadvance-m/archive/52e6b4a56081a55c8db4ad565c1066339d66da8b.tar.gz",
+                    "sha256": "5c37f94f18a27566849aeeaea1dae2c8029078ed89c94eba4a60647a1c8c2ac9"
                 }
             ]
         }
