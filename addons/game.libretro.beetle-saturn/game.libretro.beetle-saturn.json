@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.beetle-saturn",
-            "commit": "0197834478ba42a2427df993aa3a055546278952"
+            "commit": "52b7c748bae0a5f6122546adc5df833b27f85800"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/beetle-saturn-libretro/archive/7126d65b83b65b4316736434ecca2f5ff4f1a3dd.tar.gz",
-                    "sha256": "22237f731b1ac67b830c918f70eb1f0560dd20740730edfa842713f150cfabea"
+                    "url": "https://github.com/libretro/beetle-saturn-libretro/archive/673f3e5bd5f410bb8a824f27fb591c904e365fcf.tar.gz",
+                    "sha256": "4e0839c931e15d9e31e35214befe6aadc143fd5c66e932b163df21f861221b26"
                 }
             ]
         }

@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.picodrive",
-            "commit": "17f7891ae685a76c27159f468eaec0d7f54f8585"
+            "commit": "00fa39468443ff68507048bcce0b4608ce94ccc9"
         },
         {
             "type": "file",

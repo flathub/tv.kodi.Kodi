@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.gambatte",
-            "commit": "119141e6adc7604e2c94f5a2b830709842bc14ba"
+            "commit": "a8e818c1e3c5fd2a32e524dedb64c7e17aa17faa"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/gambatte-libretro/archive/77f2567d718b8973d02caa2daa8dce4953faf811.tar.gz",
-                    "sha256": "45e63bc79390093b78de025172ea289ded139f4ecf1e8072242f34d7dd540338"
+                    "url": "https://github.com/libretro/gambatte-libretro/archive/b14881d382d251c75dcf465ccc9e0f1e1bb39ca9.tar.gz",
+                    "sha256": "21abe48057798d39d22b5fc1a3da3472a461cd8d46b42b86d1ca36b3371c4a8a"
                 }
             ]
         }

@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.yabasanshiro",
-            "commit": "548dd82facd63e4d53a760f0aa44e2c291c4ff46"
+            "commit": "b3ef66d8a80b494c2fbda33c601ed569e584b20c"
         },
         {
             "type": "file",
@@ -54,8 +54,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/yabause/archive/09ed8e5b2e97e7a848ea2514545c34c7b809e399.tar.gz",
-                    "sha256": "4ba9d98c136c34e6fc6fdf2b703103fe9cdf80c38eb2c617533b4da0b5f2f91f"
+                    "url": "https://github.com/libretro/yabause/archive/10f50efbbfed745757ce20d34ced7c80f06c68dd.tar.gz",
+                    "sha256": "5097d93ee1bd6236c927fa2c51aeab6a829d694e29180cc2c07df0b452b2e67c"
                 }
             ]
         }

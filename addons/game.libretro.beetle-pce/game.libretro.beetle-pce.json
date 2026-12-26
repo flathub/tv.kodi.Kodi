@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.beetle-pce",
-            "commit": "987994f5e88762b77c6c9261d5ed8a81c03f91e3"
+            "commit": "3955fb89111787f5efa04dac6fcb56abff64ccf0"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/beetle-pce-libretro/archive/0c9db4d5d65d661100354442ff426585eaff4987.tar.gz",
-                    "sha256": "5b75b2350a5a6d0184ada25b7c90fa02c0613881bb64cf9606d6a395d6ae63f5"
+                    "url": "https://github.com/libretro/beetle-pce-libretro/archive/974fe085a9842be2069afc95beaf469a90e9ae44.tar.gz",
+                    "sha256": "69b2fb8874f0376ca7cc9eaa6f5a9a0422a767e35c4cac875305173a67a32e94"
                 }
             ]
         }

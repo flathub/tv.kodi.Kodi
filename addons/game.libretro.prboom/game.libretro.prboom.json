@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.prboom",
-            "commit": "cd5be93c1be97c5531d38f935e7474dae3e95d2e"
+            "commit": "9903970d9a7277dc9258ca86f2eb8ed4993b69ec"
         },
         {
             "type": "file",
@@ -43,8 +43,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/libretro-prboom/archive/7f063bc48e8dbec03f6eb86709947997961eef38.tar.gz",
-                    "sha256": "703004b946bb69b6f710935132735e2c0303b84960374ee7811dc6745e308b6f"
+                    "url": "https://github.com/libretro/libretro-prboom/archive/ab781e69a8bdb1e8b086df960b09a786f69850f1.tar.gz",
+                    "sha256": "e22ff0daac2a70989b762a6b7e34f8cccaf6ee3c38e3605fddf5ddb786b1f66c"
                 }
             ]
         }

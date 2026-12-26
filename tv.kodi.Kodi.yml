@@ -13,7 +13,7 @@ desktop-file-name-suffix: ' (Beta)'
 x-kodi-source: &kodi-source
   type: git
   url: https://github.com/xbmc/xbmc.git
-  commit: 7897462f7ca46d893510ded3104aa73a95c07375
+  commit: 661f936f2cb12f463f0a5af29d358bf4344ed108
   x-checker-data:
     type: git
     tag-pattern: ^(\d+\.\d+(?:\w+)?(?:-\w+)?)$
@@ -39,6 +39,7 @@ x-kodi-config-opts: &kodi-config-opts
   - -DENABLE_OPTICAL=ON
   - -DENABLE_PULSEAUDIO=ON
   - -DENABLE_PIPEWIRE=ON
+  - -DENABLE_PLIST=OFF
   - -DENABLE_SMBCLIENT=ON
   - -DENABLE_UDEV=ON
   - -DENABLE_UPNP=ON
@@ -203,8 +204,8 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://github.com/google/flatbuffers/archive/refs/tags/v25.12.19-2026-02-06-03fffb2.tar.gz
-        sha512: 61d71f830a249d16e5d9e3d7ffde40b123bddc3824c3431aeedc3c19eb9913ca5c6ae4d509a65824242b50b363037cd9d5b084170e4719d8b24762c13be054c4
+        url: https://github.com/google/flatbuffers/archive/refs/tags/v26.12.11.tar.gz
+        sha512: 41d267e41cf1db644ff1de13b370a57cc2241198ecd2044146d5e431f1fa9036d6c2b158c19526c8510c3aa9752e62b627d1499c12cf9b5af01ddd36bfc419d9
         x-checker-data:
           type: anitya
           project-id: 16642
@@ -397,8 +398,8 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.32.0/libinput-1.32.0.tar.bz2
-        sha256: 3a6065c07b118c08d0c7b7b85a265ecb050a8cfc91eeb360890d768a51b4cce9
+        url: https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.33.1/libinput-1.33.1.tar.bz2
+        sha256: 3e76b6840a74ad2392cf03bfa16ca21209ed555e1c50c7bc193821c9c209053b
         x-checker-data:
           type: anitya
           project-id: 5781
@@ -473,8 +474,8 @@ modules:
       - --disable-static
     sources:
       - type: archive
-        url: https://github.com/libimobiledevice/libplist/releases/download/2.8.1/libplist-2.8.1.tar.bz2
-        sha512: 5fac7f1a947b73053f41c6765e3225e822cf64a1defe73ffcadeec21c3af2b048de5a3981ccae44ef617932fe56778a470159d09b85ef0d196da160c70b2470f
+        url: https://github.com/libimobiledevice/libplist/releases/download/2.9.0/libplist-2.9.0.tar.bz2
+        sha512: bba0dcec4f3880d461c08cc35dabf1ec9053b31276879ed0e69a38539a9698b210dcca3782674436005ca4189ed744814e1a5a59eb3013af7438d9c6db1a0f0c
         x-checker-data:
           type: github
           repo: libimobiledevice/libplist
@@ -502,8 +503,8 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://github.com/mariadb-corporation/mariadb-connector-c/archive/refs/tags/v3.4.11.tar.gz
-        sha512: 47d6fa55a9d562c11fdf9783972d0f745236e8d671db90cf132fa6d9cf9c4761f6ac03b14cd7eefb97d339603b903e19409b5bce56a1b5463e4c2479fb3b096f
+        url: https://github.com/mariadb-corporation/mariadb-connector-c/archive/refs/tags/v3.4.12.tar.gz
+        sha512: 439666e668d92149ec9a2d885304dc6c388798ce7180ffbf5b735a431837b12b9e139c8966a2f5df3b9d64bfe1173e58c25b030dd49ad410ea7ad961e00acc07
         x-checker-data:
           type: anitya
           project-id: 16939
@@ -608,8 +609,8 @@ modules:
         PERL5LIB: /app/lib/perl5
     sources:
       - type: archive
-        url: https://download.samba.org/pub/samba/stable/samba-4.25.2.tar.gz
-        sha256: d9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26
+        url: https://download.samba.org/pub/samba/stable/samba-4.25.4.tar.gz
+        sha256: 1a9e4545100e412e5404879689e07be8d9ded2b9675745984dbe115ec3e61355
         x-checker-data:
           type: anitya
           project-id: 4758
@@ -663,6 +664,8 @@ modules:
           # bound by _verified in xbmc/interfaces/swig/fix-swig-3535.cmake
           versions:
             <=: 4.5.1
+      - type: patch
+        path: patches/swig-4.5.1-release-type-reference.patch
   - name: tinyxml
     cleanup:
       - /bin
@@ -982,6 +985,8 @@ modules:
       - *kodi-source
       - type: patch
         path: patches/kodi.sh.in.patch
+      - type: patch
+        path: patches/kodi-retroplayer-audio-realtime.patch
       - type: file
         path: addon-list.txt
         dest: build/download/

@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.mame2003_plus",
-            "commit": "566d6723fa2078dfd38babf3076170cbce86d2c8"
+            "commit": "fc9ba9054a8d60919efa4530443b212f7d3a0011"
         },
         {
             "type": "file",
@@ -42,8 +42,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/mame2003-plus-libretro/archive/2a60eda71ae0fea543a76a43b5d58086a5485256.tar.gz",
-                    "sha256": "e305bc645bef269064412c32c46836dd015e247f14da70790e8afcee7936e501"
+                    "url": "https://github.com/libretro/mame2003-plus-libretro/archive/db0aa6f96fb3b32ae577918cddfaacc74434f2f2.tar.gz",
+                    "sha256": "7e914e9ff98431943f72ea2c34c0a5f7f6ab19ba6c249a502b14070c8e579cd4"
                 }
             ]
         }

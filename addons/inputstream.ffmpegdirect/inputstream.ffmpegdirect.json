@@ -5,7 +5,7 @@
         {
             "type": "git",
             "url": "https://github.com/xbmc/inputstream.ffmpegdirect",
-            "commit": "6d2f3a368523d1e10787e5fd9df95e34f54f2cc5"
+            "commit": "0a5d6d8516c1b6eb06d22964ede2c2ebd3be9665"
         },
         {
             "type": "file",

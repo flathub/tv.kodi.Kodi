@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.pcsx-rearmed",
-            "commit": "52f627a5ff85a6a337abfeefb248867f09ea40ba"
+            "commit": "553f41e883f8545cf682ebf4edf838e71b45be8f"
         },
         {
             "type": "file",
@@ -54,8 +54,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libretro/pcsx_rearmed/archive/7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e.tar.gz",
-                    "sha256": "4f47bd98bac6cdf62dd4f7a56069b0b0d9999aa6800e636334d1788c5cf38ccf"
+                    "url": "https://github.com/libretro/pcsx_rearmed/archive/739260736b4d6ab22921ffd2391762476199c434.tar.gz",
+                    "sha256": "6eaf45f227d4f43a93992e557682042ff1292ac2ca888297a55dfa5ca0c18875"
                 }
             ]
         }

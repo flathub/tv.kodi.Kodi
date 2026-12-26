@@ -16,7 +16,7 @@
         {
             "type": "git",
             "url": "https://github.com/kodi-game/game.libretro.mgba",
-            "commit": "0a41911d383b5ef739407e3f1b8ea3e6d35bfbdf"
+            "commit": "585184ebe2603941aa097c1df6ccbfaca63177fd"
         },
         {
             "type": "file",
@@ -43,8 +43,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/mgba-emu/mgba/archive/9fcaa882f25de40258f9578480854e590db12699.tar.gz",
-                    "sha256": "d03e138c25c5d88017ff304c439f9d5d2c2cff8cd34491255f9c409139f24108"
+                    "url": "https://github.com/mgba-emu/mgba/archive/6a2c66e6afc999c069edd1a4dd2f22f29ff39d7b.tar.gz",
+                    "sha256": "8505fd2d2d86a182881584ecff9e7e3b55957ebf09bba925e0403bc0bb8d7a99"
                 }
             ]
         }
