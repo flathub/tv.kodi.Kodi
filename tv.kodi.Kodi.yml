@@ -61,8 +61,8 @@ modules:
       - /share/doc
     sources:
       - type: archive
-        url: https://code.videolan.org/videolan/dav1d/-/archive/1.5.5/dav1d-1.5.5.tar.bz2
-        sha512: 509167ee378b81dc3e9a017f1a63a5a972ad51dd752a905853ab6270084368422ff9cf57915c9b0f0ee88f93a14f453aa0556b694e82646952c711b46a569a4b
+        url: https://code.videolan.org/videolan/dav1d/-/archive/1.6.0/dav1d-1.6.0.tar.bz2
+        sha512: 0b41ead3b8197355655d04ff7c5c5ba1c0e46b3d83add40a360a5f4c9bc0936e793459c9fec8f4670b122f74ac3e3cb786b0744f40cdd217b431073bd3ef4191
         x-checker-data:
           type: anitya
           project-id: 18920
@@ -394,8 +394,8 @@ modules:
     config-opts: []
     sources:
       - type: archive
-        url: https://github.com/libimobiledevice/libplist/releases/download/2.8.1/libplist-2.8.1.tar.bz2
-        sha512: 5fac7f1a947b73053f41c6765e3225e822cf64a1defe73ffcadeec21c3af2b048de5a3981ccae44ef617932fe56778a470159d09b85ef0d196da160c70b2470f
+        url: https://github.com/libimobiledevice/libplist/releases/download/2.9.0/libplist-2.9.0.tar.bz2
+        sha512: bba0dcec4f3880d461c08cc35dabf1ec9053b31276879ed0e69a38539a9698b210dcca3782674436005ca4189ed744814e1a5a59eb3013af7438d9c6db1a0f0c
         x-checker-data:
           type: github
           repo: libimobiledevice/libplist
